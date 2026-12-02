@@ -27,4 +27,4 @@ You can find the live version of this app at the following url: https://transcen
 
 ## Did you liked this project ?
 
-If you have found this project useful for you and this project has helped you enhance your skills and your curiosity. Please consider making a small donation. It will make my day and motivate me to progress further as: https://paypal.me/VaihauArapari
+If you have found this project useful for you and this project has helped you enhance your skills and your curiosity. Please consider making a small donation. It will make my day and motivate me to progress further: https://paypal.me/VaihauArapari
