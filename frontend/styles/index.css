@@ -1,0 +1,84 @@
+#search-container, .pokemon-card { padding: 0.5rem; background-color: ghostwhite }
+
+
+nav, .pokemon-card > a { justify-content: space-between }
+
+
+nav span, #language { color: white }
+
+
+body { background: url("../assets/background.webp") no-repeat fixed; background-size: cover }
+
+
+nav { background: red; position: sticky; z-index: 10; height: 75px }
+
+
+main { margin: 3rem 2rem }
+
+
+input[type="text"] { width: 100%; font-size: 24px; border: none; outline: none }
+
+
+a { flex-direction: column; text-decoration: none; color: inherit }
+
+
+nav > * { flex: 1 }
+
+
+nav span { font-family: 'Brush Script MT'; font-size: 60px }
+
+
+#pokemon-list { gap: 1rem; padding: 1rem; background-color: rgba(255, 255, 255, 0.5); border-radius: 1rem }
+
+
+#search-container { gap: 0.5rem; border-radius: 1000px }
+
+
+.pokemon-card { border-radius: 0.5rem; opacity: 0; animation: fadeIn 0.5s ease-in forwards }
+
+
+#language { width: 6.5rem; padding: 4px 12px; appearance: base-select }
+
+
+#separator { height: 50px; border-left: 1px solid white }
+
+
+#left { gap: 1.5rem; justify-content: end }
+
+
+#no-result { display: none }
+
+
+#id-container { width: 100% }
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-100px) } 
+    to { opacity: 1; transform: translateX(0px) }
+}
+
+
+@media(width < 50rem) {
+    nav span, #separator { display: none }
+}
+
+
+@media(width < 50rem) {
+    .pokemon-card > a > img { width: 150px; height: auto }
+    .pokemon-card > a > h2 { font-size: 20px }
+}
+
+
+@media(width < 36rem) {
+    #search-container { flex: 0 ; gap: 0}
+    input[type="text"] { width: 0; }
+
+    .pokemon-card > a > img { width: 8rem; height: auto }
+    .pokemon-card > a > h2 { font-size: 1rem }
+}
+
+
+@media(width < 26rem) {
+    .pokemon-card > a > img { width: 6rem; height: auto }
+    .pokemon-card > a > h2 { font-size: 0.75rem }
+}

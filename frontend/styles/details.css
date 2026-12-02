@@ -1,0 +1,117 @@
+#profile-container, 
+#pokemon-profile, 
+#short-info, 
+#info-container, 
+#stats-container {
+    gap: 2rem
+}
+
+#profile-container, 
+#flavour, 
+#info-container, 
+#stats-container, 
+.info > h2 {
+    justify-content: center
+}
+
+#profile-container, 
+#flavour, 
+#info-container, 
+#stats-container {
+    margin-bottom: 5rem
+}
+
+#flavour, 
+#types-container > span, 
+#stats-name-container > span, 
+#stats-number-container > span, 
+.text-info { 
+    font-size: 20px
+}
+
+#profile-container, 
+#stats-container > *, 
+#short-info, 
+.info {
+    flex-direction: column
+}
+
+#types-container > span, 
+#flavour > p { 
+    text-align: center 
+}
+
+h1 { font-size: 4rem  }
+
+#background { 
+    height: 20rem; 
+    position: absolute; 
+    z-index: -10
+}
+
+#background > img { opacity: 0.5 }
+
+#profile-container {
+    height: 524px; 
+    margin-top: 5rem 
+}
+
+#types-container > span {
+    padding: 0.5rem; 
+    border-radius: 1000px;
+    width: 8rem; 
+    color: white;
+}
+
+#types-container { gap: 0.5rem }
+
+#short-info { height: 126px }
+
+h1 { height: 76px }
+
+#flavour {
+    height: 24px; 
+    margin-inline: 2rem
+}
+
+#stats-container { height: 240px }
+
+#stats-name-container > span { text-align: end }
+
+#stats-bar-container > progress { width: 60rem }
+
+.info {
+    height: 350px; 
+    width: 350px; 
+    border-radius: 1rem; 
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.8) 
+}
+        
+.text-info { height: 24px }
+
+.divider { height: auto; border-right: 2px solid }
+
+@media(width < 72rem) { 
+    #stats-bar-container > progress { width: 30rem } 
+}
+
+@media(width < 50rem) {
+    #profile-container { transform: scale(0.75); margin-bottom: 0rem }
+    .info { height: 250px; width: 250px }
+}
+
+@media(width < 42rem) { 
+    #profile-container { transform: scale(0.7) }
+    #stats-bar-container > progress { width: 24rem } 
+}
+
+@media(width < 38rem) {
+    #profile-container { transform: scale(0.6); margin-bottom: 0rem }
+    #info-container { flex-direction: column; align-items: center }
+    #stats-bar-container > progress { display: none }
+}
+
+@media(width < 30rem) {
+    #profile-container { transform: scale(0.45); margin-bottom: 0rem }
+    #flavour { margin-bottom: 10rem }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails</title>
+    <link rel = "icon" type = "image/x-icon" href = "../assets/pokeball.svg">
+    <link rel = "stylesheet" href = "../styles/style.css">
+    <link rel = "stylesheet" href = "../styles/details.css">
+    <script type = "module" src = "../scripts/details.js"></script>
+</head>
+<body>
+    <div id = "background">
+        <img src="../assets/pokedex.svg" width = "270" height = "270">
+    </div>
+    <main>
+
+        <div id = "profile-container">
+            <div id = "pokemon-profile">
+                <a class = "arrow" href = "">
+                    <img src="../assets/chevron_left.svg"  width = "250" height = "250">
+                </a>
+                <img id = "image" width = "350" height = "350">
+                <a class = "arrow" href = "">
+                    <img src="../assets/chevron_right.svg"  width = "250" height = "250">
+                </a>
+            </div>
+            <div id = "short-info">
+                <h1></h1>
+                <div id = "types-container"></div>  
+            </div>
+        </div>
+
+        <div id = "flavour">
+            
+        </div>
+
+        <div id = "info-container">
+            <div class = "info">
+                <h2>
+                    <img src = "../assets/height.svg"  width = "28" height = "28">
+                    高さ
+                </h2>
+                <p class = "text-info"></p>
+            </div>
+            <div class = "divider"></div>
+            <div class = "info">
+                <h2>
+                    <img src = "../assets/weight.svg" width = "28" height = "28">
+                    重量
+                </h2>
+                <p class = "text-info"></p>
+            </div>
+        </div>
+
+        <div id = "stats-container">
+            <div id = "stats-name-container">
+                <span class = "stats-name">HP</span>
+                <span class = "stats-name">ATK</span>
+                <span class = "stats-name">DEF</span>
+                <span class = "stats-name">SATK</span>
+                <span class = "stats-name">SDEF</span>
+                <span class = "stats-name">SPD</span>
+            </div>
+            <div class = "divider"></div>
+            <div id = "stats-number-container">
+                <span class = "stats-number"></span>
+                <span class = "stats-number"></span>
+                <span class = "stats-number"></span>
+                <span class = "stats-number"></span>
+                <span class = "stats-number"></span>
+                <span class = "stats-number"></span>
+            </div>
+            <div id = "stats-bar-container">
+                <progress max = "255"></progress>
+                <progress max = "255"></progress>
+                <progress max = "255"></progress>
+                <progress max = "255"></progress>
+                <progress max = "255"></progress>
+                <progress max = "255"></progress>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Trebuchet MS' 
+}
+
+
+nav,
+
+#background {
+    width: 100%;
+    top: 0;
+    padding: 0 1rem
+}
+
+
+nav, #pokemon-list, #search-container, #left, .pokemon-card, .pokemon-card > a,
+
+#background, #profile-container, #pokemon-profile, #short-info, #types-container, #flavour, #info-container, #stats-container, #stats-container > *, .info, .info > h2 { 
+    display: flex 
+}
+
+
+#pokemon-list, .pokemon-card,
+
+#stats-container > *, .info { 
+    justify-content: space-evenly 
+}
+
+
+nav, #search-container, #left, .pokemon-card > a,
+
+#background, #profile-container, #pokemon-profile, #short-info, .info {
+    align-items: center
+}
+
+
+#pokemon-list,
+
+#stats-container { 
+    flex-wrap: wrap
+}
