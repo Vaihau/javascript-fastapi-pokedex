@@ -14,7 +14,7 @@ This project is an example showing how to create a custom REST API in Python usi
 <img src = "img/img1.webp" width = "480" height = "270">
 <img src = "img/img2.webp" width = "480" height = "270">
 
-You can find the live version of this app at the following url: https://transcendent-malabi-dfc70e.netlify.app
+You can find the live version of this app at the following url: https://harmonious-mooncake-e0dc97.netlify.app
 
 ## How to use this project
 
